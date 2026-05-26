@@ -69,12 +69,6 @@ src/
 
 ---
 
-# Backend
-
-Repositorio backend:
-
-LINK_BACKEND
----
 # Autor
 
 Anthony Aldair Martinez Monge
